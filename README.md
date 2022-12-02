@@ -1,14 +1,8 @@
-# Welcome to my Github profile 👋
+## About Me
 
-I am a french student passionate about math and computer science. 
 I learned programming by myself and I am fascinated by what we can do with it.
 
 ## Javascript and TypeScript
-
-I started working with Javascript since 2017 ( TypeScript since 2019 ) and I 
-appreciate its versatility, we can start from backend to frontend with Javascript.
-It is very convenient in most cases.
-
 
 [![JavaScript](img/JavaScript.png)][JavaScript]
 [![TypeScript](img/Typescript.png)][TypeScript]
@@ -23,8 +17,6 @@ It is very convenient in most cases.
 
 ## Python
 
-Python is a useful language for many cases like data science, machine learning, API...
-
 [![Python](img/Python.png)][Python]
 [![Numpy](img/Numpy.png)][Numpy]
 [![Flask](img/Flask.png)][Flask]
@@ -34,19 +26,16 @@ Python is a useful language for many cases like data science, machine learning, 
 
 ## PHP 
 
-I have started working with PHP for Web development, but now I use it less and less.
-
 [![PHP](img/PHP.png)][PHP]
 [![Symfony](img/Symfony.png)][Symfony]
 [![Composer](img/Composer.png)][Composer]
 
 
 ## Embedded system
-I am using arduino and raspberry, and I never gave them up.
-We can do a lot with these electronic board. Mostly for domotic they are very useful.
 
 [![Arduino](img/Arduino.png)][Arduino]
 [![Raspberry](img/Raspberry.png)][Raspberry]
+[![Espressif](img/Espressif.png)][Espressif]
 
 ## Other tools
 
@@ -95,3 +84,4 @@ We can do a lot with these electronic board. Mostly for domotic they are very us
 [Latex]: https://github.com/alexba6
 [Fusion]: https://github.com/alexba6
 [Kicad]: https://github.com/alexba6
+[Espressif]: https://github.com/alexba6
