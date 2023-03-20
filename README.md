@@ -1,7 +1,3 @@
-## About Me
-
-I learned programming by myself and I am fascinated by what we can do with it.
-
 ## Javascript and TypeScript
 
 [![JavaScript](img/JavaScript.png)][JavaScript]
