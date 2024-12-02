@@ -19,14 +19,6 @@
 [![Opencv](img/Opencv.png)][Opencv]
 
 
-
-## PHP 
-
-[![PHP](img/PHP.png)][PHP]
-[![Symfony](img/Symfony.png)][Symfony]
-[![Composer](img/Composer.png)][Composer]
-
-
 ## Embedded system
 
 [![Arduino](img/Arduino.png)][Arduino]
