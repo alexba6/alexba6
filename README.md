@@ -1,44 +1,29 @@
-## Javascript and TypeScript
+## About Me
 
-[![JavaScript](img/JavaScript.png)][JavaScript]
-[![TypeScript](img/Typescript.png)][TypeScript]
-[![Jest](img/Jest.png)][Jest]
-[![NodeJs](img/NodeJs.png)][NodeJs]
-[![TypeORM](img/TypeORM.png)][TypeORM]
-[![Expressjs](img/Expressjs.png)][Expressjs]
+**Master's student in Data Science & Embedded Systems** at [Télécom Paris](https://www.telecom-paris.fr/)  
+Currently exploring the intersection of **Machine Learning**, **Embedded Systems**.
+
+## Core Expertise
+
+**Programming Languages**  
+[![Python](img/Python.png)][Python] [![Rust](img/Rust.png)][Rust] [![C](img/C.png)][C] [![Cpp](img/Cpp.png)][Cpp] [![TypeScript](img/Typescript.png)][TypeScript]
+
+**Data Science & AI**  
+[![Scikit](img/Scikit.png)][Scikit] [![PyTorch](img/PyTorch.png)][PyTorch]
+
+**Embedded Systems**  
+[![Arduino](img/Arduino.png)][Arduino] [![Raspberry](img/Raspberry.png)][Raspberry] [![Espressif](img/Espressif.png)][Espressif]
+
+**Full-Stack Development**  
 [![ReactJs](img/ReactJs.png)][ReactJs]
-[![ReactNative](img/ReactNative.png)][ReactNative]
-[![Redux](img/Redux.png)][Redux]
-[![Webpack](img/Webpack.png)][Webpack]
+[![NextJs](img/NextJs.png)][NextJs]
+[![NestJs](img/NestJs.png)][NestJs]
+[![NodeJs](img/NodeJs.png)][NodeJs]
 
-## Python
+**Tools & Infrastructure**  
+[![Git](img/Git.png)][Git] [![Docker](img/Docker.png)][Docker] [![Latex](img/Latex.png)][Latex]
 
-[![Python](img/Python.png)][Python]
-[![Numpy](img/Numpy.png)][Numpy]
-[![Flask](img/Flask.png)][Flask]
-[![Opencv](img/Opencv.png)][Opencv]
-
-
-## Embedded system
-
-[![Arduino](img/Arduino.png)][Arduino]
-[![Raspberry](img/Raspberry.png)][Raspberry]
-[![Espressif](img/Espressif.png)][Espressif]
-
-## Other tools
-
-[![Git](img/Git.png)][Git]
-[![Docker](img/Docker.png)][Docker]
-[![Mysql](img/Mysql.png)][Mysql]
-[![Postgress](img/Postgress.png)][Postgress]
-[![Bash](img/Bash.png)][Bash]
-[![Bootstrap](img/Bootstrap.png)][Bootstrap]
-[![HTML](img/HTML.png)][HTML]
-[![CSS](img/CSS.png)][CSS]
-[![SASS](img/SASS.png)][SASS]
-[![Latex](img/Latex.png)][Latex]
-[![Fusion](img/Fusion.png)][Fusion]
-[![Kicad](img/Kicad.png)][Kicad]
+---
 
 
 [JavaScript]: https://github.com/alexba6
@@ -55,9 +40,6 @@
 [Numpy]: https://github.com/alexba6
 [Flask]: https://github.com/alexba6
 [Opencv]: https://github.com/alexba6
-[PHP]: https://github.com/alexba6
-[Symfony]: https://github.com/alexba6
-[Composer]: https://github.com/alexba6
 [Arduino]: https://github.com/alexba6
 [Raspberry]: https://github.com/alexba6
 [Git]: https://github.com/alexba6
@@ -73,3 +55,10 @@
 [Fusion]: https://github.com/alexba6
 [Kicad]: https://github.com/alexba6
 [Espressif]: https://github.com/alexba6
+[Rust]: https://github.com/alexba6
+[C]: https://github.com/alexba6
+[Cpp]: https://github.com/alexba6
+[NextJs]: https://github.com/alexba6
+[NestJs]: https://github.com/alexba6
+[Scikit]: https://github.com/alexba6
+[PyTorch]: https://github.com/alexba6
